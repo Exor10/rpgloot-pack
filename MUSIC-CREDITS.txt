@@ -1,0 +1,76 @@
+oroth_2.ogg
+  'Juggernaut' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/juggernaut/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 1.3 dB quieter, saved as Ogg Vorbis.
+
+oroth_reset.ogg
+  'Fate and Fortune' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/fate-and-fortune/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 2 dB quieter, saved as Ogg Vorbis.
+
+oroth_final.ogg
+  'Goliath' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/goliath/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: rearranged to loop: from 4:53 it goes back to 1:09 and on to 3:30, where the piece returns to its
+  opening, and the ending is left out. 1.8 dB quieter, saved as Ogg Vorbis.
+
+morvath.ogg
+  'March of Midnight' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/march-of-midnight/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 2.0 dB quieter, saved as Ogg Vorbis.
+
+azgar.ogg
+  'Balefire' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/balefire/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 1.4 dB quieter, saved as Ogg Vorbis.
+
+nyxara.ogg
+  'Eyes in the Void' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/eyes-in-the-void/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 2.1 dB quieter, saved as Ogg Vorbis.
+
+vaelith.ogg
+  'Maleficus' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/maleficus/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 2.0 dB quieter, saved as Ogg Vorbis.
+
+kraken.ogg
+  'Incantation' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/incantation/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: the first 80 seconds and the silence at the end cut, 2.6 dB quieter, saved as Ogg Vorbis.
+
+sorcerer.ogg
+  'Hour of the Witch' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/hour-of-the-witch/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 1.8 dB quieter, saved as Ogg Vorbis.
+
+rebis.ogg
+  'The Black Waltz' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/the-black-waltz/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 2.9 dB quieter, saved as Ogg Vorbis.
+
+rebis_perfect.ogg
+  'The Summoning' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/the-summoning/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 0.9 dB quieter, saved as Ogg Vorbis.
+
+slayer.ogg
+  'Blackmoor Ninjas (No Vocals)' by Matthew Pablo (www.matthewpablo.com) - licensed under CC BY 3.0.
+  https://opengameart.org/content/blackmoor-ninjas-battle-theme  https://creativecommons.org/licenses/by/3.0/
+  Changed here: the loop plays twice in a row, 4.0 dB quieter, saved as Ogg Vorbis.
+
+titan.ogg
+  'Colossal Boss Battle Theme' by Matthew Pablo (www.matthewpablo.com) - licensed under CC BY 3.0.
+  https://opengameart.org/content/colossal-boss-battle-theme  https://creativecommons.org/licenses/by/3.0/
+  Changed here: the loop plays twice in a row, 4.7 dB quieter, saved as Ogg Vorbis.
+
+warlord.ogg
+  'Pariah' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+  https://www.scottbuckley.com.au/library/pariah/  https://creativecommons.org/licenses/by/4.0/
+  Changed here: silence at both ends cut, 1.3 dB quieter, saved as Ogg Vorbis.
+
+valdrakk.ogg
+  'Soul Ripper' by Alexandr Zhelanov (www.youtube.com/@AlexandrZhelanovsMusic) - licensed under CC BY 4.0.
+  https://opengameart.org/content/soul-ripper  https://creativecommons.org/licenses/by/4.0/
+  Changed here: the slow opening and ending cut, so that it starts with the drums and loops on the beat, 8.2 dB quieter,
+  saved as Ogg Vorbis.
